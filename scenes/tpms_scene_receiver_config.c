@@ -209,7 +209,7 @@ static void tpms_config_build_list(TPMSApp* app) {
     variable_item_set_current_value_index(item, autosave_index);
     variable_item_set_current_value_text(item, autosave_text[autosave_index]);
 
-    /* TPMSE 4.5.3 new option of showing unknown data, useful mainly with autosave */
+    /* TPMSE 4.5.4 new option of showing unknown data, useful mainly with autosave */
     item = variable_item_list_add(
         app->variable_item_list,
         "Debug Unknown",
