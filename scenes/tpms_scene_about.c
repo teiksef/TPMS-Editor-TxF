@@ -19,7 +19,7 @@ void tpms_scene_about_on_enter(void* context) {
         14,
         AlignCenter,
         AlignBottom,
-        "\e#\e!          TPMS           \e!\n",
+        "\e#\e!       TPMS Editor       \e!\n",
         false);
 
     FuriString* text = furi_string_alloc();
