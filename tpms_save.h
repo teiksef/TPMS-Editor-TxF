@@ -96,7 +96,7 @@ bool tpms_autosave_process_decoder(
     uint8_t wake_profile,
     bool wake_profile_valid);
 
-/* TPMSE 4.5.3 Debug Unknown */
+/* TPMSE 4.5.4 Debug Unknown */
 bool tpms_debugunknown_load_enabled(void);
 bool tpms_debugunknown_set_enabled(TPMSApp* app, bool enabled);
 // likely not a most proper way to do it

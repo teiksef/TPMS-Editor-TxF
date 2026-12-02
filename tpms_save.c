@@ -1167,7 +1167,7 @@ bool tpms_autosave_process_decoder(
     return saved;
 }
 
-/* ---- TPMS 4.5.3 unknown data handling ---- */
+/* ---- TPMS 4.5.4 unknown data handling ---- */
 
 #define TPMS_DEBUGUNKNOWN_CONFIG_TYPE "TPMS DebugUnknown Config"
 #define TPMS_DEBUGUNKNOWN_CONFIG_VERSION 1U
