@@ -9,14 +9,14 @@
 
 typedef struct TPMSApp TPMSApp;
 
-#define TPMS_PROFILE_FOLDER EXT_PATH("apps_data/tpms_editor/profiles")
-#define TPMS_PROFILE_RX_FOLDER EXT_PATH("apps_data/tpms_editor/profiles/rx")
-#define TPMS_PROFILE_EDITED_FOLDER EXT_PATH("apps_data/tpms_editor/profiles/edited")
-#define TPMS_AUTOSAVE_FOLDER EXT_PATH("apps_data/tpms_editor/autosave")
-#define TPMS_AUTOSAVE_CONFIG EXT_PATH("apps_data/tpms_editor/autosave.cfg")
+#define TPMS_PROFILE_FOLDER APP_DATA_PATH("/profiles")
+#define TPMS_PROFILE_RX_FOLDER APP_DATA_PATH("/profiles/rx")
+#define TPMS_PROFILE_EDITED_FOLDER APP_DATA_PATH("/profiles/edited")
+#define TPMS_AUTOSAVE_FOLDER APP_DATA_PATH("/autosave")
+#define TPMS_AUTOSAVE_CONFIG APP_DATA_PATH("/autosave.cfg")
 #define TPMS_AUTOSAVE_DEFAULT_ENABLED true
 
-#define TPMS_DEBUGUNKNOWN_CONFIG EXT_PATH("apps_data/tpms_editor/debugunk.cfg")
+#define TPMS_DEBUGUNKNOWN_CONFIG APP_DATA_PATH("/debugunk.cfg")
 #define TPMS_DEBUGUNKNOWN_DEFAULT_ENABLED false
 
 /** Save the exact signed RAW timings retained for a received history item. */
